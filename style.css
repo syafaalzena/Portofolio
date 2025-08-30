@@ -1,0 +1,95 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image:url(ecb8e244e1d084b574713bc4b5f924d0.jpg);
+    background-size: cover;
+    color: #0e0d0d;
+    line-height: 1.5;
+}
+
+/* Header */
+.container-nav {
+    background: rgba(31, 28, 28, 0.83); /* transparan putih */
+    padding: 1rem 2rem;
+    text-align: center;
+    border-bottom: 1px solid #4a4747;
+    position: sticky;
+    top: 0;
+    backdrop-filter: saturate(180%) blur(10px);
+    -webkit-backdrop-filter: saturate(180%) blur(10px);
+    z-index: 10;
+}
+
+.container-nav h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: aliceblue;
+}
+
+.container-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.container-nav ul li a {
+    text-decoration: none;
+    color: #26228c;
+    font-weight: 600;
+}
+
+.container-nav ul li a:hover {
+    color: #007bff;
+}
+
+/* Bagian gambar dan teks */
+.gambar {
+    text-align: center;
+    margin: 2rem 1rem;
+    
+}
+
+.gambar img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #3a437b;
+    box-shadow: 0 4px 8px #a4a6abcd;
+
+}
+
+
+.gambar h2 {
+    margin-top: 1rem;
+    font-size: 2rem;
+}
+
+.gambar h3 {
+    font-weight: bold;
+    font-size: 200%;
+    color: #41368e;
+    font-family:Arial, Helvetica, sans-serif;
+    text-shadow: 0 4px 8px #929396ee;
+
+
+}
+
+.gambar p {
+    max-width: 450px;
+    margin: 0.5rem auto 0 auto;
+    color: #2a2020;
+    font-weight: bold;
+}
+
+
+
+ 
